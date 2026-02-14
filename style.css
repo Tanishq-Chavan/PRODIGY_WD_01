@@ -1,0 +1,85 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color:greenyellow;
+}
+
+/* --- Navigation Menu Styles --- */
+.navbar {
+    position: fixed; /* Fixes the menu to the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.4s ease; /* Smooth transition for background change */
+    z-index: 1000;
+}
+
+.navbar.scrolled {
+    background-color: #222; /* Background becomes dark on scroll */
+    padding: 15px 50px; /* Slight resize on scroll */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin: 0 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    font-size: 18px;
+    transition: 0.3s; /* Smooth transition for hover */
+}
+
+/* Hover Effect: Changes color when hovering over a link */
+.nav-links li a:hover {
+    color: #00bcd4; /* Cyan color on hover */
+}
+
+/* --- Section Styles (For Demonstration) --- */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://source.unsplash.com/1600x900/?tech') no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.section {
+    height: 100vh;
+    padding: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.section:nth-child(even) {
+    background-color: #ddd;
+}
